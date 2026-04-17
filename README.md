@@ -1,4 +1,4 @@
-# Hi there visitors ! :wave:
+# Hi there ! :wave:
 
 ### AI Engineer | Machine Learning & GenAI Specialist
 Building autonomous systems and deep learning architectures to solve real-world challenges.
